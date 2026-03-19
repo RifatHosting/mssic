@@ -1,0 +1,15 @@
+{
+  "name": "sonique",
+  "version": "1.0.0",
+  "description": "SONIQUE - The last music app you'll ever need. Built by Rifat Radli Hidayat.",
+  "private": true,
+  "scripts": {
+    "start": "npx serve . -p 3000",
+    "dev": "npx serve . -p 3000 --no-clipboard",
+    "build": "echo 'Static site - no build step needed'",
+    "preview": "npx serve . -p 4000"
+  },
+  "keywords": ["music", "player", "offline", "free"],
+  "author": "Rifat Radli Hidayat",
+  "license": "MIT"
+}

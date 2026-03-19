@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SONIQUE — Music Player</title>
+  <link rel="stylesheet" href="src/styles/main.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,200;0,9..40,400;0,9..40,500;1,9..40,200&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎵</text></svg>" />
+</head>
+<body>
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">SONIQUE</div>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#player">Player</a>
+      <a href="#about">About</a>
+    </div>
+    <a href="app/index.html" class="nav-cta" id="navCta">Get App</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="noise"></div>
+    </div>
+
+    <div class="hero-eyebrow">
+      <span class="badge">FREE · OFFLINE · NO ADS</span>
+    </div>
+
+    <h1 class="hero-title">
+      <span class="line" data-text="THE">THE</span>
+      <span class="line accent" data-text="LAST">LAST</span>
+      <span class="line" data-text="MUSIC">MUSIC</span>
+      <span class="line" data-text="APP">APP</span>
+      <span class="line sub-line" data-text="YOU'LL EVER NEED">YOU'LL EVER NEED</span>
+    </h1>
+
+    <p class="hero-sub">
+      Beautifully engineered. Brutally simple.<br/>
+      Zero subscriptions. Zero compromises.
+    </p>
+
+    <div class="hero-actions">
+      <a href="app/index.html" class="btn-primary" id="heroGetApp">
+        <span class="btn-inner">
+          <svg width="20" height="20" fill="none" viewBox="0 0 24 24"><path d="M12 16l-5-5h3V4h4v7h3l-5 5z" fill="currentColor"/><path d="M5 20h14v-2H5v2z" fill="currentColor"/></svg>
+          Get App — Free
+        </span>
+        <span class="btn-shine"></span>
+      </a>
+      <a href="#player" class="btn-ghost">
+        Watch Demo
+        <svg width="16" height="16" fill="none" viewBox="0 0 24 24"><path d="M8 5v14l11-7L8 5z" fill="currentColor"/></svg>
+      </a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-num">100%</span>
+        <span class="stat-label">Free Forever</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">0</span>
+        <span class="stat-label">Ads or Tracking</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">∞</span>
+        <span class="stat-label">Songs Supported</span>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>SCROLL</span>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee">
+      <span>FREE FOREVER</span><span class="dot">●</span>
+      <span>OFFLINE FIRST</span><span class="dot">●</span>
+      <span>ZERO ADS</span><span class="dot">●</span>
+      <span>LOSSLESS AUDIO</span><span class="dot">●</span>
+      <span>DARK MODE</span><span class="dot">●</span>
+      <span>EQUALIZER</span><span class="dot">●</span>
+      <span>CROSSFADE</span><span class="dot">●</span>
+      <span>SLEEP TIMER</span><span class="dot">●</span>
+      <span>FREE FOREVER</span><span class="dot">●</span>
+      <span>OFFLINE FIRST</span><span class="dot">●</span>
+      <span>ZERO ADS</span><span class="dot">●</span>
+      <span>LOSSLESS AUDIO</span><span class="dot">●</span>
+      <span>DARK MODE</span><span class="dot">●</span>
+      <span>EQUALIZER</span><span class="dot">●</span>
+      <span>CROSSFADE</span><span class="dot">●</span>
+      <span>SLEEP TIMER</span><span class="dot">●</span>
+    </div>
+  </div>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="section-header">
+      <span class="section-label">WHY SONIQUE</span>
+      <h2 class="section-title">Built different.<br/>By design.</h2>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-card featured" data-delay="0">
+        <div class="feature-icon">
+          <svg width="32" height="32" fill="none" viewBox="0 0 24 24"><path d="M12 3v10.55A4 4 0 1010 17V7h4V3h-2z" fill="currentColor" opacity=".3"/><path d="M10 21a2 2 0 100-4 2 2 0 000 4z" fill="currentColor"/></svg>
+        </div>
+        <div class="feature-content">
+          <h3>Lossless Audio</h3>
+          <p>Support for FLAC, WAV, AIFF, and every format your ears deserve. No compression, no excuses.</p>
+        </div>
+        <div class="feature-decoration"></div>
+      </div>
+
+      <div class="feature-card" data-delay="100">
+        <div class="feature-icon">
+          <svg width="32" height="32" fill="none" viewBox="0 0 24 24"><path d="M1 9l2 2c4.97-4.97 13.03-4.97 18 0l2-2C16.93 2.93 7.08 2.93 1 9zm8 8l3 3 3-3a4.237 4.237 0 00-6 0zm-4-4l2 2a7.074 7.074 0 0110 0l2-2C15.14 9.14 8.87 9.14 5 13z" fill="currentColor"/></svg>
+        </div>
+        <h3>Works Offline</h3>
+        <p>Your music, your rules. No internet? No problem. Full functionality, always.</p>
+      </div>
+
+      <div class="feature-card" data-delay="200">
+        <div class="feature-icon">
+          <svg width="32" height="32" fill="none" viewBox="0 0 24 24"><path d="M3 18h6v-2H3v2zm0-5h12v-2H3v2zm0-7v2h18V6H3zm18 9.5c0 2.49-2.01 4.5-4.5 4.5S12 17.99 12 15.5 14.01 11 16.5 11s4.5 2.01 4.5 4.5zm-2.5-.5h-1.5V13h-1v2H15v1h1.5v1.5h1V16H19v-1h-1.5V13h-1v.5z" fill="currentColor" opacity=".4"/><path d="M19 15h-1.5v-1.5h-1V15H15v1h1.5v1.5h1V16H19v-1z" fill="currentColor"/></svg>
+        </div>
+        <h3>10-Band EQ</h3>
+        <p>Professional-grade equalizer with presets for every genre. Tune your sound, your way.</p>
+      </div>
+
+      <div class="feature-card" data-delay="300">
+        <div class="feature-icon">
+          <svg width="32" height="32" fill="none" viewBox="0 0 24 24"><path d="M12 22c1.1 0 2-.9 2-2h-4a2 2 0 002 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z" fill="currentColor"/></svg>
+        </div>
+        <h3>Smart Notifications</h3>
+        <p>Media controls on your lock screen. Never miss a beat, never unlock your phone.</p>
+      </div>
+
+      <div class="feature-card" data-delay="400">
+        <div class="feature-icon">
+          <svg width="32" height="32" fill="none" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" fill="currentColor"/><path d="M12 2a10 10 0 100 20A10 10 0 0012 2zm0 18a8 8 0 110-16 8 8 0 010 16z" fill="currentColor" opacity=".3"/></svg>
+        </div>
+        <h3>Crossfade</h3>
+        <p>Seamless transitions between tracks. DJ-quality mixing built right in.</p>
+      </div>
+
+      <div class="feature-card" data-delay="500">
+        <div class="feature-icon">
+          <svg width="32" height="32" fill="none" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zm4.24 16L12 15.45 7.77 18l1.12-4.81-3.73-3.23 4.92-.42L12 5l1.92 4.53 4.92.42-3.73 3.23L16.23 18z" fill="currentColor"/></svg>
+        </div>
+        <h3>Smart Playlists</h3>
+        <p>Auto-curated playlists based on mood, tempo, and your listening habits.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLAYER PREVIEW -->
+  <section class="player-preview" id="player">
+    <div class="player-bg-text">SONIQUE</div>
+    <div class="section-header">
+      <span class="section-label">LIVE DEMO</span>
+      <h2 class="section-title">Hear it.<br/>Feel it.</h2>
+    </div>
+
+    <div class="player-showcase">
+      <div class="player-mockup">
+        <div class="mockup-phone">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <div class="mini-player">
+              <div class="mini-header">
+                <span class="mini-label">NOW PLAYING</span>
+                <span class="mini-menu">···</span>
+              </div>
+              <div class="album-art-container">
+                <div class="album-art" id="albumArt">
+                  <div class="vinyl-disc" id="vinylDisc">
+                    <div class="vinyl-label">
+                      <span>S</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="album-glow"></div>
+              </div>
+              <div class="track-info">
+                <div class="track-name" id="trackName">Midnight Drive</div>
+                <div class="track-artist" id="trackArtist">SONIQUE Demo</div>
+              </div>
+              <div class="waveform-container">
+                <div class="waveform" id="waveform">
+                  <div class="wave-bars">
+                    <div class="bar" style="--h:30%"></div>
+                    <div class="bar" style="--h:60%"></div>
+                    <div class="bar" style="--h:45%"></div>
+                    <div class="bar" style="--h:80%"></div>
+                    <div class="bar" style="--h:55%"></div>
+                    <div class="bar" style="--h:70%"></div>
+                    <div class="bar" style="--h:40%"></div>
+                    <div class="bar" style="--h:90%"></div>
+                    <div class="bar" style="--h:65%"></div>
+                    <div class="bar" style="--h:50%"></div>
+                    <div class="bar" style="--h:75%"></div>
+                    <div class="bar" style="--h:35%"></div>
+                    <div class="bar" style="--h:85%"></div>
+                    <div class="bar" style="--h:60%"></div>
+                    <div class="bar" style="--h:45%"></div>
+                    <div class="bar" style="--h:70%"></div>
+                    <div class="bar" style="--h:55%"></div>
+                    <div class="bar" style="--h:80%"></div>
+                    <div class="bar" style="--h:40%"></div>
+                    <div class="bar" style="--h:65%"></div>
+                    <div class="bar" style="--h:50%"></div>
+                    <div class="bar" style="--h:75%"></div>
+                    <div class="bar" style="--h:30%"></div>
+                    <div class="bar" style="--h:90%"></div>
+                  </div>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill" id="progressFill"></div>
+                  <div class="progress-thumb" id="progressThumb"></div>
+                </div>
+                <div class="time-display">
+                  <span id="currentTime">0:00</span>
+                  <span id="totalTime">3:47</span>
+                </div>
+              </div>
+              <div class="controls">
+                <button class="ctrl-btn shuffle-btn" id="shuffleBtn" title="Shuffle">
+                  <svg width="20" height="20" fill="none" viewBox="0 0 24 24"><path d="M10.59 9.17L5.41 4 4 5.41l5.17 5.17 1.42-1.41zM14.5 4l2.04 2.04L4 18.59 5.41 20 17.96 7.46 20 9.5V4h-5.5zm.33 9.41l-1.41 1.41 3.13 3.13L14.5 20H20v-5.5l-2.04 2.04-3.13-3.13z" fill="currentColor"/></svg>
+                </button>
+                <button class="ctrl-btn prev-btn" id="prevBtn" title="Previous">
+                  <svg width="20" height="20" fill="none" viewBox="0 0 24 24"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z" fill="currentColor"/></svg>
+                </button>
+                <button class="ctrl-btn play-btn" id="playBtn" title="Play/Pause">
+                  <svg class="play-icon" width="28" height="28" fill="none" viewBox="0 0 24 24"><path d="M8 5v14l11-7L8 5z" fill="currentColor"/></svg>
+                  <svg class="pause-icon" width="28" height="28" fill="none" viewBox="0 0 24 24" style="display:none"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z" fill="currentColor"/></svg>
+                </button>
+                <button class="ctrl-btn next-btn" id="nextBtn" title="Next">
+                  <svg width="20" height="20" fill="none" viewBox="0 0 24 24"><path d="M6 18l8.5-6L6 6v12zm2-8.14L11.03 12 8 14.14V9.86zM16 6h2v12h-2z" fill="currentColor"/></svg>
+                </button>
+                <button class="ctrl-btn repeat-btn" id="repeatBtn" title="Repeat">
+                  <svg width="20" height="20" fill="none" viewBox="0 0 24 24"><path d="M7 7h10v3l4-4-4-4v3H5v6h2V7zm10 10H7v-3l-4 4 4 4v-3h12v-6h-2v4z" fill="currentColor"/></svg>
+                </button>
+              </div>
+              <div class="volume-row">
+                <svg width="16" height="16" fill="none" viewBox="0 0 24 24"><path d="M18.5 12c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM5 9v6h4l5 5V4L9 9H5zm7-.17v6.34L9.83 13H7v-2h2.83L12 8.83z" fill="currentColor" opacity=".5"/></svg>
+                <input type="range" class="volume-slider" id="volumeSlider" min="0" max="100" value="80" />
+                <svg width="16" height="16" fill="none" viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z" fill="currentColor"/></svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="player-info">
+        <div class="info-pill">Interactive Demo</div>
+        <h3 class="player-info-title">A player that<br/>respects your ears</h3>
+        <p class="player-info-desc">Experience studio-quality audio with zero latency, precision controls, and an interface so clean it disappears — leaving only the music.</p>
+        <ul class="player-features">
+          <li>
+            <span class="check">✓</span>
+            Gapless playback between tracks
+          </li>
+          <li>
+            <span class="check">✓</span>
+            ReplayGain normalization
+          </li>
+          <li>
+            <span class="check">✓</span>
+            Sleep timer with fade out
+          </li>
+          <li>
+            <span class="check">✓</span>
+            Scrobbling support
+          </li>
+        </ul>
+        <a href="app/index.html" class="btn-primary">
+          <span class="btn-inner">Open Full App</span>
+          <span class="btn-shine"></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARISON -->
+  <section class="comparison" id="compare">
+    <div class="section-header">
+      <span class="section-label">THE COMPETITION</span>
+      <h2 class="section-title">No contest.</h2>
+    </div>
+
+    <div class="compare-table-wrap">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th class="sonique-col">SONIQUE</th>
+            <th>Spotify</th>
+            <th>Apple Music</th>
+            <th>YouTube Music</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Completely Free</td>
+            <td class="sonique-col"><span class="yes">✓</span></td>
+            <td><span class="no">✗</span></td>
+            <td><span class="no">✗</span></td>
+            <td><span class="no">✗</span></td>
+          </tr>
+          <tr>
+            <td>Offline Playback</td>
+            <td class="sonique-col"><span class="yes">✓</span></td>
+            <td><span class="partial">Premium Only</span></td>
+            <td><span class="partial">Paid</span></td>
+            <td><span class="partial">Paid</span></td>
+          </tr>
+          <tr>
+            <td>No Ads</td>
+            <td class="sonique-col"><span class="yes">✓</span></td>
+            <td><span class="no">✗</span></td>
+            <td><span class="yes">✓</span></td>
+            <td><span class="no">✗</span></td>
+          </tr>
+          <tr>
+            <td>Lossless Audio</td>
+            <td class="sonique-col"><span class="yes">✓</span></td>
+            <td><span class="partial">Limited</span></td>
+            <td><span class="partial">Paid</span></td>
+            <td><span class="no">✗</span></td>
+          </tr>
+          <tr>
+            <td>Local File Support</td>
+            <td class="sonique-col"><span class="yes">✓</span></td>
+            <td><span class="no">✗</span></td>
+            <td><span class="partial">Limited</span></td>
+            <td><span class="no">✗</span></td>
+          </tr>
+          <tr>
+            <td>No Tracking</td>
+            <td class="sonique-col"><span class="yes">✓</span></td>
+            <td><span class="no">✗</span></td>
+            <td><span class="no">✗</span></td>
+            <td><span class="no">✗</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD / CTA SECTION -->
+  <section class="download-section" id="download">
+    <div class="download-bg">
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="download-content">
+      <span class="section-label">GET STARTED</span>
+      <h2 class="download-title">
+        <span>Your music,</span>
+        <span class="accent">unchained.</span>
+      </h2>
+      <p class="download-sub">Free forever. Open source. No strings attached.</p>
+      <div class="download-actions">
+        <a href="app/index.html" class="btn-primary btn-xl">
+          <span class="btn-inner">
+            <svg width="22" height="22" fill="none" viewBox="0 0 24 24"><path d="M12 16l-5-5h3V4h4v7h3l-5 5z" fill="currentColor"/><path d="M5 20h14v-2H5v2z" fill="currentColor"/></svg>
+            Download Free
+          </span>
+          <span class="btn-shine"></span>
+        </a>
+        <div class="download-note">Web App · No Installation Required</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / DEVELOPER -->
+  <section class="about" id="about">
+    <div class="section-header">
+      <span class="section-label">THE MAKER</span>
+    </div>
+    <div class="about-content">
+      <div class="about-photo">
+        <div class="about-avatar">
+          <span>RR</span>
+          <div class="avatar-ring"></div>
+        </div>
+      </div>
+      <div class="about-text">
+        <h2 class="about-name">Rifat Radli Hidayat</h2>
+        <p class="about-role">Developer & Designer</p>
+        <p class="about-bio">
+          SONIQUE is built with passion for people who care about their music experience.
+          No venture capital. No monetization schemes. Just clean, beautiful software
+          crafted to give you the best possible listening experience — forever free.
+        </p>
+        <div class="about-tags">
+          <span>#AudioEngineer</span>
+          <span>#OpenSource</span>
+          <span>#PureCode</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">SONIQUE</div>
+        <p>The last music app you'll ever need.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <span class="footer-heading">Product</span>
+          <a href="app/index.html">Web App</a>
+          <a href="#features">Features</a>
+          <a href="#compare">Compare</a>
+        </div>
+        <div class="footer-col">
+          <span class="footer-heading">Developer</span>
+          <a href="#about">About</a>
+          <a href="https://github.com" target="_blank">GitHub</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 SONIQUE · Built by <strong>Rifat Radli Hidayat</strong></span>
+      <span class="footer-badge">FREE · OPEN SOURCE</span>
+    </div>
+  </footer>
+
+  <script src="src/components/cursor.js"></script>
+  <script src="src/components/animations.js"></script>
+  <script src="src/components/player-demo.js"></script>
+</body>
+</html>
